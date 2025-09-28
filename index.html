@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Descubra Maragogi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <section id="painel-grid" class="grid"></section>
+  </main>
+
+  <dialog id="modalMare" class="modal">
+    <form method="dialog">
+      <header class="modal-header">
+        <h2>Consulte a Tábua da Maré</h2>
+        <button class="close" type="button" onclick="document.getElementById('modalMare').close()">&times;</button>
+      </header>
+      <div class="modal-body">
+        <p>Veja o tipo de maré exatamente na data da sua viagem.</p>
+        <div class="mare-box">
+          <label for="dataMare" class="mare-label">Data:</label>
+          <div class="date-field">
+            <input id="dataMare" type="date" />
+          </div>
+        </div>
+        <div class="mare-button-box">
+          <button id="btnMare" type="button" class="mare-button">Obter resultado</button>
+        </div>
+        <div id="resultadoMare" class="resultado"></div>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="modalBeneficios" class="modal">
+    <form method="dialog">
+      <header class="modal-header">
+        <h2>4 benefícios liberados para você</h2>
+        <button class="close" type="button" onclick="document.getElementById('modalBeneficios').close()">&times;</button>
+      </header>
+      <div class="modal-body beneficios-list">
+        <div onclick="document.getElementById('modalB1').showModal()">💰 Economize muuuito</div>
+        <div onclick="document.getElementById('modalB2').showModal()">🗺️ Viaje do seu jeito</div>
+        <div onclick="document.getElementById('modalB3').showModal()">🧭 Planeje com precisão</div>
+        <div onclick="document.getElementById('modalB4').showModal()">💼 Negócios e renda</div>
+      </div>
+    </form>
+  </dialog>
+
+  <footer class="footer">
+    <small>Feito com ❤️ para viajantes.</small>
+  </footer>
+
+  <!-- Firebase e App -->
+  <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore-compat.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
+
